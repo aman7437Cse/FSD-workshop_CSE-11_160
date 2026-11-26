@@ -1,0 +1,56 @@
+[
+  {
+    "id": "emp-101",
+    "name": "Olivia Chen",
+    "email": "olivia.chen@company.com",
+    "department": "Design",
+    "role": "Product Designer",
+    "status": "Active",
+    "joined": "2023-08-14"
+  },
+  {
+    "id": "emp-102",
+    "name": "Noah Williams",
+    "email": "noah.williams@company.com",
+    "department": "Engineering",
+    "role": "Frontend Engineer",
+    "status": "Active",
+    "joined": "2022-11-07"
+  },
+  {
+    "id": "emp-103",
+    "name": "Ava Patel",
+    "email": "ava.patel@company.com",
+    "department": "Marketing",
+    "role": "Marketing Lead",
+    "status": "On Leave",
+    "joined": "2021-05-24"
+  },
+  {
+    "id": "emp-104",
+    "name": "Ethan Brooks",
+    "email": "ethan.brooks@company.com",
+    "department": "Engineering",
+    "role": "Backend Engineer",
+    "status": "Active",
+    "joined": "2024-01-15"
+  },
+  {
+    "id": "emp-105",
+    "name": "Mia Thompson",
+    "email": "mia.thompson@company.com",
+    "department": "People & Culture",
+    "role": "People Partner",
+    "status": "Active",
+    "joined": "2022-03-02"
+  },
+  {
+    "id": "emp-106",
+    "name": "Liam Garcia",
+    "email": "liam.garcia@company.com",
+    "department": "Finance",
+    "role": "Financial Analyst",
+    "status": "Inactive",
+    "joined": "2020-09-10"
+  }
+]
