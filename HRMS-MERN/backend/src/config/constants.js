@@ -1,0 +1,38 @@
+export const ROLES = {
+  ADMIN: 'ADMIN',
+  MANAGER: 'MANAGER',
+  EMPLOYEE: 'EMPLOYEE',
+};
+
+export const ROLE_VALUES = Object.values(ROLES);
+
+export const EMPLOYEE_STATUSES = ['ACTIVE', 'ON_LEAVE', 'RESIGNED', 'TERMINATED'];
+
+export const EMPLOYMENT_TYPES = ['FULL_TIME', 'PART_TIME', 'CONTRACT', 'INTERN'];
+
+export const ATTENDANCE_STATUSES = ['PRESENT', 'ABSENT', 'HALF_DAY', 'LATE', 'ON_LEAVE'];
+
+export const LEAVE_TYPES = ['CASUAL', 'SICK', 'EARNED'];
+
+export const LEAVE_STATUSES = ['PENDING', 'APPROVED', 'REJECTED', 'CANCELLED'];
+
+export const PAYROLL_STATUSES = ['DRAFT', 'PROCESSED', 'PAID'];
+
+export const NOTIFICATION_TYPES = [
+  'LEAVE_APPLIED',
+  'LEAVE_APPROVED',
+  'LEAVE_REJECTED',
+  'PAYROLL_PROCESSED',
+  'PAYROLL_PAID',
+  'ATTENDANCE_ALERT',
+  'SYSTEM',
+];
+
+export const ATTENDANCE_RULES = {
+  TIMEZONE: process.env.ATTENDANCE_TIMEZONE || 'Asia/Kolkata',
+  SHIFT_START_HOUR: Number(process.env.SHIFT_START_HOUR ?? 9),
+  SHIFT_START_MINUTE: Number(process.env.SHIFT_START_MINUTE ?? 30),
+  LATE_GRACE_MINUTES: Number(process.env.LATE_GRACE_MINUTES ?? 45),
+  HALF_DAY_MAX_HOURS: Number(process.env.HALF_DAY_MAX_HOURS ?? 4),
+};
+
